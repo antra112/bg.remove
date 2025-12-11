@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InstaBGRemove</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@imgly/background-removal@latest/dist/background-removal.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>InstaBGRemove</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">How it works</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <h2>Free AI Background Remover</h2>
+        <p>Upload your image and remove the background instantly!</p>
+        <input type="file" id="imageUpload" accept="image/*">
+        <button id="removeBgBtn">Upload Image</button>
+    </section>
+
+    <section class="how-it-works">
+        <h3>How it works</h3>
+        <ol>
+            <li>Upload your image.</li>
+            <li>Our AI removes the background.</li>
+            <li>Download your new image!</li>
+        </ol>
+    </section>
+
+    <section class="results">
+        <h3>Results</h3>
+        <div id="beforeAfterContainer">
+            <div id="beforeImageContainer">
+                <h4>Before</h4>
+                <img id="beforeImage" src="" alt="Before Background Removal">
+            </div>
+            <div id="afterImageContainer">
+                <h4>After</h4>
+                <img id="afterImage" src="" alt="After Background Removal">
+            </div>
+        </div>
+        <button id="downloadBtn" style="display:none;">Download Processed Image</button>
+    </section>
+
+    <footer>
+        <p>© 2025 InstaBGRemove – Free AI Background Remover Tool</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
